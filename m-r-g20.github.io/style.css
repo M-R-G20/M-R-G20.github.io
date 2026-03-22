@@ -1,0 +1,155 @@
+
+.bodoni-moda-<uniquifier> {
+  font-family: "Bodoni Moda", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.montserrat-<uniquifier> {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+p {
+  font-family: "Bodoni Moda", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  width: 300px;
+  padding-left:50px;
+  font-size: 13px;
+  color: whitesmoke;
+  padding-top: 50px;
+}
+
+p1 {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  width: 250px;
+float: right;
+margin-top: -900px;
+padding-right: 100px;
+font-size: 12px;
+}
+
+p2 {
+   font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  float: right;
+  margin-top: -560px;
+  padding-right: 80px;
+  font-size: 16px;
+
+}
+
+p3{
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  float: right;
+  margin-top: -160px;
+  padding-right: 15px;
+}
+p4 {
+  font-family: "Bodoni Moda", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-size: 10px;
+float: right;
+margin-top: 0px;
+padding-left: 800px;
+}
+
+h6 {
+  font-family: "Bodoni Moda", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-size: 30px;
+  float: right;
+  padding-right: 560px;
+  margin-top: -1130px;
+}
+
+h7 {
+  font-family: "Bodoni Moda", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-size: 30px;
+  float: right;
+  padding-right: 650px;
+  margin-top: -900px;
+  color: whitesmoke;
+
+}
+
+h1{
+  font-family: "Bodoni Moda", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-size: 22px;
+  padding-left: 46px;
+  color: whitesmoke;
+  padding-top: 150px;
+}
+
+h2{
+  font-family: "Bodoni Moda", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-size: 22px;
+  float: right;
+  text-align: right;
+  padding-right: 250px;
+  margin-top: -920px;
+}
+
+h3{
+  font-family: "Bodoni Moda", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-size: 22px;
+  float: right;
+  margin-top: -630px;
+  padding-right: 150px;
+}
+h4{ 
+  font-family: "Bodoni Moda", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-size: 20px;
+  float: right;
+  margin-top: -240px;
+  padding-right: 100px;
+}
+
+h5{
+  font-family: "Bodoni Moda", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-size: 18px;
+  float: right;
+  margin-top: 130px;
+  padding-right: 100px;
+}
+body{
+  background-image: url(images/face.png);
+
+}
+
+
+
+
+
+
+
+
+
